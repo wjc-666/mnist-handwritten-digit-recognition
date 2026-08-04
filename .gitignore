@@ -1,0 +1,9 @@
+.idea/
+__pycache__/
+*.pth
+data/MNIST/raw/
+*.gz
+*.zip
+*.png
+*.jpg
+*.jpeg
